@@ -1,0 +1,1 @@
+Learn touch typing with this program. Simply extract all files to a desired location on your pc and double click index.html this is it
